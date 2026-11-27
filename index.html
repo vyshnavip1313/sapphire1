@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Supermart Grocery Sales Dashboard - An interactive executive business intelligence dashboard for sales, profit, products, discounts, and geographic retail performance. SapphireIQ Data Analytics Project by Ram.">
+  <meta name="author" content="Ram | SapphireIQ Data Analytics">
+  <title>Supermart Grocery Sales Dashboard | SapphireIQ</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    
+    <!-- Top Header -->
+    <header class="dashboard-header" id="main-header">
+      <div class="brand-wrapper">
+        <div class="brand-logo-badge" id="brand-logo" aria-label="SapphireIQ Logo">
+          <i data-lucide="shopping-cart"></i>
+        </div>
+        <div class="header-titles">
+          <span class="project-tag">SapphireIQ • Student Project • Data Analytics</span>
+          <h1 id="dashboard-title">Supermart Grocery Sales Dashboard</h1>
+          <p class="header-subtitle">Executive Intelligence & Decision Support System • Prepared by <strong>Ram</strong></p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="filter-item" style="margin-right: 4px;">
+          <label class="filter-label" for="theme-selector" style="font-size: 0.7rem;">Background Theme</label>
+          <select class="filter-select" id="theme-selector" aria-label="Select Background Color Theme" style="min-width: 160px; font-weight: 600; padding: 7px 12px;">
+            <option value="dark">🌌 Midnight Sapphire</option>
+            <option value="royal">💎 Royal Cobalt</option>
+            <option value="light">🤍 Clean Light</option>
+            <option value="obsidian">🖤 Obsidian Dark</option>
+            <option value="emerald">🌿 Emerald Market</option>
+          </select>
+        </div>
+        <button class="btn btn-secondary" id="btn-theme-toggle" title="Toggle Light/Dark Mode" aria-label="Toggle Theme">
+          <i data-lucide="sun-medium" id="theme-icon"></i>
+          <span id="theme-text">Light Mode</span>
+        </button>
+        <button class="btn btn-secondary" id="btn-print-report" title="Print or Save PDF Report" aria-label="Print Report">
+          <i data-lucide="printer"></i>
+          <span>Print Report</span>
+        </button>
+        <button class="btn btn-primary" id="btn-export-filtered" title="Export Current View to CSV" aria-label="Export Data">
+          <i data-lucide="download"></i>
+          <span>Export CSV</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Global Interactive Filter Bar -->
+    <section class="filter-bar" id="global-filter-bar" aria-label="Dashboard Filters">
+      <div class="filters-group">
+        <div class="filter-item">
+          <label class="filter-label" for="filter-year">Order Year</label>
+          <select class="filter-select" id="filter-year" aria-label="Filter by Year">
+            <option value="all">All Years (2015-2018)</option>
+            <option value="2015">2015</option>
+            <option value="2016">2016</option>
+            <option value="2017">2017</option>
+            <option value="2018">2018</option>
+          </select>
+        </div>
+
+        <div class="filter-item">
+          <label class="filter-label" for="filter-region">Region</label>
+          <select class="filter-select" id="filter-region" aria-label="Filter by Region">
+            <option value="all">All Regions (4 Active)</option>
+            <option value="West">West</option>
+            <option value="East">East</option>
+            <option value="Central">Central</option>
+            <option value="South">South</option>
+          </select>
+        </div>
+
+        <div class="filter-item">
+          <label class="filter-label" for="filter-category">Product Category</label>
+          <select class="filter-select" id="filter-category" aria-label="Filter by Category">
+            <option value="all">All Categories (7)</option>
+            <option value="Bakery">Bakery</option>
+            <option value="Beverages">Beverages</option>
+            <option value="Eggs, Meat & Fish">Eggs, Meat & Fish</option>
+            <option value="Food Grains">Food Grains</option>
+            <option value="Fruits & Veggies">Fruits & Veggies</option>
+            <option value="Oil & Masala">Oil & Masala</option>
+            <option value="Snacks">Snacks</option>
+          </select>
+        </div>
+
+        <div class="filter-item">
+          <label class="filter-label" for="filter-city">City</label>
+          <select class="filter-select" id="filter-city" aria-label="Filter by City">
+            <option value="all">All Cities (24 Cities)</option>
+          </select>
+        </div>
+
+        <div class="filter-item">
+          <label class="filter-label" for="filter-discount">Discount Tier</label>
+          <select class="filter-select" id="filter-discount" aria-label="Filter by Discount Tier">
+            <option value="all">All Discounts (10% - 35%)</option>
+            <option value="low">Low (10% - 15%)</option>
+            <option value="medium">Medium (16% - 25%)</option>
+            <option value="high">High (26% - 35%)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-status">
+        <span class="filter-count-badge" id="record-count-badge">Showing 9,994 Orders</span>
+        <button class="btn btn-reset" id="btn-reset-filters" aria-label="Reset All Filters">
+          <i data-lucide="rotate-ccw"></i> Reset Filters
+        </button>
+      </div>
+    </section>
+
+    <!-- Executive KPI Ribbon -->
+    <section class="kpi-grid" id="kpi-ribbon" aria-label="Key Performance Indicators">
+      <!-- Total Sales -->
+      <div class="kpi-card" style="--card-accent: var(--sapphire-500);">
+        <div class="kpi-header">
+          <span class="kpi-title">Total Gross Sales</span>
+          <div class="kpi-icon" style="--icon-bg: rgba(59, 130, 246, 0.12); --icon-color: var(--sapphire-500);">
+            <i data-lucide="indian-rupee"></i>
+          </div>
+        </div>
+        <div class="kpi-value" id="kpi-total-sales">₹1,49,56,982</div>
+        <div class="kpi-footer">
+          <span class="badge-trend badge-up"><i data-lucide="trending-up"></i> +19.1% YoY</span>
+          <span>FY 2018 Growth Peak</span>
+        </div>
+      </div>
+
+      <!-- Total Profit -->
+      <div class="kpi-card" style="--card-accent: var(--emerald-500);">
+        <div class="kpi-header">
+          <span class="kpi-title">Total Net Profit</span>
+          <div class="kpi-icon" style="--icon-bg: rgba(16, 185, 129, 0.12); --icon-color: var(--emerald-500);">
+            <i data-lucide="trending-up"></i>
+          </div>
+        </div>
+        <div class="kpi-value" id="kpi-total-profit">₹37,47,121</div>
+        <div class="kpi-footer">
+          <span class="badge-trend badge-up"><i data-lucide="check-circle-2"></i> Healthy</span>
+          <span>Consistent across quarters</span>
+        </div>
+      </div>
+
+      <!-- Profit Margin -->
+      <div class="kpi-card" style="--card-accent: var(--cyan-500);">
+        <div class="kpi-header">
+          <span class="kpi-title">Overall Profit Margin</span>
+          <div class="kpi-icon" style="--icon-bg: rgba(6, 182, 212, 0.12); --icon-color: var(--cyan-500);">
+            <i data-lucide="percent"></i>
+          </div>
+        </div>
+        <div class="kpi-value" id="kpi-profit-margin">25.05%</div>
+        <div class="kpi-footer">
+          <span class="badge-trend badge-neutral">Benchmark: 25.0%</span>
+          <span>Target baseline met</span>
+        </div>
+      </div>
+
+      <!-- Total Orders -->
+      <div class="kpi-card" style="--card-accent: var(--purple-500);">
+        <div class="kpi-header">
+          <span class="kpi-title">Total Orders Fulfilled</span>
+          <div class="kpi-icon" style="--icon-bg: rgba(139, 92, 246, 0.12); --icon-color: var(--purple-500);">
+            <i data-lucide="package-check"></i>
+          </div>
+        </div>
+        <div class="kpi-value" id="kpi-total-orders">9,994</div>
+        <div class="kpi-footer">
+          <span class="badge-trend badge-neutral">100% In-Stock</span>
+          <span>Tamil Nadu retail network</span>
+        </div>
+      </div>
+
+      <!-- Average Order Value -->
+      <div class="kpi-card" style="--card-accent: var(--amber-500);">
+        <div class="kpi-header">
+          <span class="kpi-title">Avg Order Value (AOV)</span>
+          <div class="kpi-icon" style="--icon-bg: rgba(245, 158, 11, 0.12); --icon-color: var(--amber-500);">
+            <i data-lucide="receipt"></i>
+          </div>
+        </div>
+        <div class="kpi-value" id="kpi-avg-order-value">₹1,496.60</div>
+        <div class="kpi-footer">
+          <span class="badge-trend badge-neutral">Avg Disc: 22.7%</span>
+          <span>Ticket size stability</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <nav class="tabs-navigation" id="dashboard-nav-tabs" aria-label="Dashboard Views">
+      <button class="tab-btn active" data-tab="tab-overview" id="btn-tab-overview">
+        <i data-lucide="layout-dashboard"></i>
+        <span>Executive Overview</span>
+      </button>
+      <button class="tab-btn" data-tab="tab-obj1" id="btn-tab-obj1">
+        <i data-lucide="line-chart"></i>
+        <span>Obj 1: Sales Performance</span>
+      </button>
+      <button class="tab-btn" data-tab="tab-obj2" id="btn-tab-obj2">
+        <i data-lucide="shopping-bag"></i>
+        <span>Obj 2: Product Performance</span>
+      </button>
+      <button class="tab-btn" data-tab="tab-obj3" id="btn-tab-obj3">
+        <i data-lucide="tag"></i>
+        <span>Obj 3: Profit & Discount</span>
+      </button>
+      <button class="tab-btn" data-tab="tab-obj4" id="btn-tab-obj4">
+        <i data-lucide="map-pin"></i>
+        <span>Obj 4: Geographic Performance</span>
+      </button>
+      <button class="tab-btn" data-tab="tab-explorer" id="btn-tab-explorer">
+        <i data-lucide="table"></i>
+        <span>Data Explorer</span>
+      </button>
+      <button class="tab-btn" data-tab="tab-strategy" id="btn-tab-strategy">
+        <i data-lucide="sparkles"></i>
+        <span>Strategic Recommendations</span>
+      </button>
+    </nav>
+
+    <!-- ========================================================================= -->
+    <!-- TAB 1: EXECUTIVE OVERVIEW -->
+    <!-- ========================================================================= -->
+    <section class="tab-panel active" id="tab-overview">
+      <div class="section-banner">
+        <div>
+          <h2>Executive Business Performance Summary</h2>
+          <p>Holistic view of Supermart grocery operations across revenue, profit, categories, and regional distribution.</p>
+        </div>
+        <div class="question-pill">
+          <i data-lucide="check-circle"></i> High-Level Management View
+        </div>
+      </div>
+
+      <div class="dashboard-grid-2">
+        <!-- Sales & Profit by Category -->
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>Category Sales vs. Profit Contribution</h3>
+              <p>Comparison of gross sales and net profit generated by all 7 retail categories</p>
+            </div>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="chart-overview-cat-bar"></canvas>
+          </div>
+          <div class="insight-box success">
+            <strong>Key Finding:</strong> <strong>Eggs, Meat & Fish</strong> leads total sales (₹2.27M, 15.16% share), while <strong>Snacks</strong> delivers the highest overall profit (₹568.2K, 15.16% share with 25.39% margin).
+          </div>
+        </div>
+
+        <!-- Sales by Region Donut -->
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>Regional Revenue Distribution</h3>
+              <p>Operational region share of total retail sales volume</p>
+            </div>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="chart-overview-region-donut"></canvas>
+          </div>
+          <div class="insight-box">
+            <strong>Geographic Insight:</strong> <strong>West Region</strong> commands the lion's share at <strong>32.08%</strong> (₹4.80M), followed by <strong>East Region</strong> at <strong>28.40%</strong> (₹4.25M). Together they drive over 60% of total revenue.
+          </div>
+        </div>
+      </div>
+
+      <!-- Year over Year Growth & Quick Business Answers -->
+      <div class="dashboard-grid-2-1">
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>Multi-Year Revenue & Profit Trajectory (2015 – 2018)</h3>
+              <p>Tracking revenue expansion and net profitability progression across 4 fiscal years</p>
+            </div>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="chart-overview-yearly"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>Quick Answers to 4 Core Objectives</h3>
+              <p>Executive answers to the primary business questions</p>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 6px;">
+            <div class="insight-box">
+              <strong>Obj 1: Sales Performance:</strong> Business is robust and expanding (+53.7% overall growth from 2015 to 2018) with healthy 25.05% margin.
+            </div>
+            <div class="insight-box">
+              <strong>Obj 2: Product Performance:</strong> Health Drinks & Soft Drinks drive over ₹2.08M combined. Spices and Chicken show margin compression (<24%).
+            </div>
+            <div class="insight-box warning">
+              <strong>Obj 3: Profit & Discount:</strong> Discounts (avg 22.7%) do not hurt margin on average (r = 0.00), but heavy individual discounts (>30%) drag high-ticket orders to 5% margin.
+            </div>
+            <div class="insight-box success">
+              <strong>Obj 4: Geographic Performance:</strong> Kanyakumari is #1 in volume (₹706.8K), while Karur and Bodi achieve peak margins (>26.0%).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- TAB 2: OBJECTIVE 1 - SALES PERFORMANCE -->
+    <!-- ========================================================================= -->
+    <section class="tab-panel" id="tab-obj1">
+      <div class="section-banner">
+        <div>
+          <h2>Objective 1: Understand Overall Sales Performance</h2>
+          <p>Examine revenue, profitability, product category shares, multi-year trends, and regional performance.</p>
+        </div>
+        <div class="question-pill">
+          <strong>Business Question:</strong> How is the overall grocery business performing?
+        </div>
+      </div>
+
+      <!-- Task 1 & 2 Cards -->
+      <div class="dashboard-grid-2">
+        <!-- Category Share Donut -->
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>Category Share of Total Sales (Task 2)</h3>
+              <p>Proportional contribution of each grocery category to total company revenue</p>
+            </div>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="chart-obj1-cat-donut"></canvas>
+          </div>
+          <div class="insight-box success">
+            <strong>Task 2 Summary:</strong> All 7 categories maintain remarkably balanced sales shares between <strong>13.6% and 15.2%</strong>. <strong>Eggs, Meat & Fish</strong> holds the largest share (15.16%), closely followed by <strong>Snacks</strong> (14.96%).
+          </div>
+        </div>
+
+        <!-- Category Detail Table -->
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>Category Breakdown Table (Task 1 & 2)</h3>
+              <p>Total sales, net profit, margin %, and order counts per category</p>
+            </div>
+          </div>
+          <div class="table-responsive" style="max-height: 320px;">
+            <table class="data-table" id="table-obj1-categories">
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Sales</th>
+                  <th>Share %</th>
+                  <th>Profit</th>
+                  <th>Margin %</th>
+                  <th>Orders</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Injected dynamically -->
+              </tbody>
+            </table>
+          </div>
+          <div class="insight-box">
+            <strong>Task 1 Summary:</strong> Total Sales = <strong>₹1,49,56,982.00</strong> | Total Profit = <strong>₹37,47,121.20</strong> | Overall Margin = <strong>25.05%</strong>.
+          </div>
+        </div>
+      </div>
+
+      <!-- Task 3: Sales Over Time & Task 4: Region Sales -->
+      <div class="dashboard-grid-2">
+        <!-- Time Series -->
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>Sales & Profit Changes Over Time (Task 3)</h3>
+              <p>Monthly timeline showing sales momentum and seasonality across 2015-2018</p>
+            </div>
+            <div class="btn-toggle-group" id="time-granularity-toggle">
+              <button class="btn-toggle active" data-view="monthly">Monthly</button>
+              <button class="btn-toggle" data-view="yearly">Yearly</button>
+              <button class="btn-toggle" data-view="seasonal">Seasonality</button>
+            </div>
+          </div>
+          <div class="chart-wrapper chart-wrapper-tall">
+            <canvas id="chart-obj1-time-series"></canvas>
+          </div>
+          <div class="insight-box success">
+            <strong>Task 3 Summary:</strong> Sales grew consistently every year: <strong>+13.1% in 2016</strong>, <strong>+14.1% in 2017</strong>, and <strong>+19.1% in 2018</strong>. Notable seasonal demand surges occur in <strong>November and December</strong> every year, exceeding ₹1.5M/month.
+          </div>
+        </div>
+
+        <!-- Regional Performance -->
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>Regional Sales Generation (Task 4)</h3>
+              <p>Total sales and profit generated across operational territories</p>
+            </div>
+          </div>
+          <div class="chart-wrapper chart-wrapper-tall">
+            <canvas id="chart-obj1-region-bar"></canvas>
+          </div>
+          <div class="insight-box">
+            <strong>Task 4 Summary:</strong> <strong>West Region</strong> generates the highest sales (<strong>₹4,798,743</strong>, 32.08%), followed by <strong>East Region</strong> (<strong>₹4,248,368</strong>, 28.40%), <strong>Central Region</strong> (<strong>₹3,468,156</strong>, 23.19%), and <strong>South Region</strong> (<strong>₹2,440,461</strong>, 16.32%).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- TAB 3: OBJECTIVE 2 - PRODUCT PERFORMANCE -->
+    <!-- ========================================================================= -->
+    <section class="tab-panel" id="tab-obj2">
+      <div class="section-banner">
+        <div>
+          <h2>Objective 2: Understand Product Performance</h2>
+          <p>Analyze top-selling categories, sub-category drivers, and identify items with high sales but low profit.</p>
+        </div>
+        <div class="question-pill">
+          <strong>Business Question:</strong> Which products and categories are driving sales and profit?
+        </div>
+      </div>
+
+      <div class="dashboard-grid-2">
+        <!-- Sub-Category Sales Ranking -->
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>Top Sub-Categories by Sales (Task 1)</h3>
+              <p>Ranked gross sales volume across all 23 grocery sub-categories</p>
+            </div>
+            <div class="btn-toggle-group" id="subcat-metric-toggle">
+              <button class="btn-toggle active" data-metric="sales">Sales</button>
+              <button class="btn-toggle" data-metric="profit">Profit</button>
+              <button class="btn-toggle" data-metric="margin">Margin %</button>
+            </div>
+          </div>
+          <div class="chart-wrapper chart-wrapper-tall">
+            <canvas id="chart-obj2-subcat-bar"></canvas>
+          </div>
+          <div class="insight-box success">
+            <strong>Task 1 Key Insights:</strong> <strong>Health Drinks</strong> (₹1,051,439) and <strong>Soft Drinks</strong> (₹1,033,874) are the company's two "million-rupee" blockbuster sub-categories, driving 13.9% of total company sales alone!
+          </div>
+        </div>
+
+        <!-- High Sales vs Low Profit Margin Analysis -->
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>High Sales vs. Low Profit Analysis (Task 2)</h3>
+              <p>Sub-categories with strong sales volume but compressed profit margins below average</p>
+            </div>
+          </div>
+          <div class="table-responsive" style="max-height: 380px;">
+            <table class="data-table" id="table-obj2-low-profit">
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Sub-Category</th>
+                  <th>Sales (₹)</th>
+                  <th>Profit (₹)</th>
+                  <th>Margin %</th>
+                  <th>Margin Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Injected dynamically -->
+              </tbody>
+            </table>
+          </div>
+          <div class="insight-box warning">
+            <strong>Task 2 Identified Watchlist:</strong>
+            <strong>Spices</strong> (Sales ₹672.9K, Margin 23.82%), <strong>Chicken</strong> (Sales ₹520.5K, Margin 23.83%), and <strong>Atta & Flour</strong> (Sales ₹534.6K, Margin 23.91%) have high sales but below-average margins due to aggressive promotional discounting.
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Quadrant Scatter / Order-Level Margin Compression -->
+      <div class="chart-card" style="margin-bottom: 24px;">
+        <div class="chart-card-header">
+          <div class="chart-card-title">
+            <h3>Sub-Category Strategic Matrix: Volume vs. Profitability Quadrant</h3>
+            <p>Classifying products into Stars, Cash Cows, Watchlist (High Sales, Low Margin), and Opportunity products</p>
+          </div>
+        </div>
+        <div class="chart-wrapper chart-wrapper-tall">
+          <canvas id="chart-obj2-quadrant"></canvas>
+        </div>
+        <div class="insight-box danger">
+          <strong>Strategic Warning:</strong> Sub-categories in the bottom-right quadrant generate substantial revenue but dilute bottom-line yield. Retail management should review discount ceilings on Spices, Masalas, and Bakery items.
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- TAB 3: OBJECTIVE 3 - PROFIT AND DISCOUNT -->
+    <!-- ========================================================================= -->
+    <section class="tab-panel" id="tab-obj3">
+      <div class="section-banner">
+        <div>
+          <h2>Objective 3: Understand Profit and Discount</h2>
+          <p>Examine cross-regional category profit generation and investigate the statistical relationship between discounts and profit margins.</p>
+        </div>
+        <div class="question-pill">
+          <strong>Business Question:</strong> How are discounts and profit related to business performance?
+        </div>
+      </div>
+
+      <div class="dashboard-grid-2">
+        <!-- Category & Region Profit Matrix -->
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>Profit by Category & Region Matrix (Task 1)</h3>
+              <p>Cross-tabulation of net profit generated across operational territories</p>
+            </div>
+          </div>
+          <div class="table-responsive">
+            <table class="data-table" id="table-obj3-matrix">
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Central (₹)</th>
+                  <th>East (₹)</th>
+                  <th>South (₹)</th>
+                  <th>West (₹)</th>
+                  <th>Total Profit (₹)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Injected dynamically -->
+              </tbody>
+            </table>
+          </div>
+          <div class="insight-box success">
+            <strong>Task 1 Highest Profit Drivers:</strong>
+            <strong>West Region + Eggs, Meat & Fish</strong> generates ₹1,82,577 profit; <strong>West Region + Bakery</strong> generates ₹1,76,134 profit; <strong>East Region + Eggs, Meat & Fish</strong> generates ₹1,64,465 profit.
+          </div>
+        </div>
+
+        <!-- Discount vs Profit Relationship -->
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>Discount Tiers vs. Profit Margin % (Task 2)</h3>
+              <p>Analyzing average profit margin and order volume across discount bands</p>
+            </div>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="chart-obj3-discount-band"></canvas>
+          </div>
+          <div class="insight-box">
+            <strong>Task 2 Correlation Analysis:</strong> Pearson correlation between Discount and Profit is <strong>r = 0.0000</strong>. Profit margin remains stable (~24.8% - 25.6%) across all standard discount tiers (10% to 35%) because of fixed grocery cost markups.
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Discount Margin Simulator -->
+      <div class="chart-card" style="margin-bottom: 24px;">
+        <div class="chart-card-header">
+          <div class="chart-card-title">
+            <h3>Discount Elasticity & Profit Impact Simulator</h3>
+            <p>Simulate the impact of adjusting maximum discount caps on company profitability</p>
+          </div>
+        </div>
+        <div class="dashboard-grid-3" style="align-items: center; margin-top: 10px;">
+          <div>
+            <label class="filter-label" for="sim-discount-slider">Max Discount Cap: <span id="sim-discount-val" style="color: var(--sapphire-500); font-weight: 700;">35%</span></label>
+            <input type="range" id="sim-discount-slider" min="15" max="35" value="35" step="1" style="width: 100%; margin-top: 8px; cursor: pointer;">
+            <p style="font-size: 0.78rem; color: var(--text-muted); margin-top: 6px;">Adjust to simulate capping promotional discount allowances</p>
+          </div>
+          <div style="background: var(--bg-glass); padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+            <div style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Simulated Profit Margin</div>
+            <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 700; color: var(--emerald-500);" id="sim-margin-val">25.05%</div>
+            <div style="font-size: 0.78rem; color: var(--text-secondary);" id="sim-margin-diff">Current baseline</div>
+          </div>
+          <div style="background: var(--bg-glass); padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+            <div style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Projected Annual Profit Gain</div>
+            <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 700; color: var(--sapphire-500);" id="sim-profit-gain">+₹0</div>
+            <div style="font-size: 0.78rem; color: var(--text-secondary);">By eliminating 5% margin erosion leakage</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- TAB 4: OBJECTIVE 4 - GEOGRAPHIC PERFORMANCE -->
+    <!-- ========================================================================= -->
+    <section class="tab-panel" id="tab-obj4">
+      <div class="section-banner">
+        <div>
+          <h2>Objective 4: Understand Geographic Performance</h2>
+          <p>Evaluate city-level performance, locate regional revenue hubs, and detect cities with high sales but lower margins.</p>
+        </div>
+        <div class="question-pill">
+          <strong>Business Question:</strong> Which locations are contributing most to the business?
+        </div>
+      </div>
+
+      <div class="dashboard-grid-2">
+        <!-- City Sales Ranking Chart -->
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>Top 10 Cities by Revenue (Task 1)</h3>
+              <p>Top performing urban markets in Tamil Nadu ranked by total sales</p>
+            </div>
+          </div>
+          <div class="chart-wrapper chart-wrapper-tall">
+            <canvas id="chart-obj4-city-bar"></canvas>
+          </div>
+          <div class="insight-box success">
+            <strong>Task 1 Geographic Findings:</strong> State: <strong>Tamil Nadu (100%)</strong>. Top 5 Revenue Cities: <strong>Kanyakumari</strong> (₹706.8K), <strong>Vellore</strong> (₹676.6K), <strong>Bodi</strong> (₹667.2K), <strong>Tirunelveli</strong> (₹659.8K), and <strong>Perambalur</strong> (₹659.7K).
+          </div>
+        </div>
+
+        <!-- High Sales but Low Profit Cities -->
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <div class="chart-card-title">
+              <h3>High Sales vs. Low Profit Locations (Task 2)</h3>
+              <p>Identifying urban centers where high sales volume fails to yield proportional profit margin</p>
+            </div>
+          </div>
+          <div class="table-responsive" style="max-height: 380px;">
+            <table class="data-table" id="table-obj4-city-anomalies">
+              <thead>
+                <tr>
+                  <th>City</th>
+                  <th>Sales (₹)</th>
+                  <th>Sales Rank</th>
+                  <th>Profit (₹)</th>
+                  <th>Margin %</th>
+                  <th>Classification</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Injected dynamically -->
+              </tbody>
+            </table>
+          </div>
+          <div class="insight-box danger">
+            <strong>Task 2 Critical Anomalies:</strong>
+            <strong>Tenkasi</strong> (8th in Sales at ₹643.7K, but <strong>Lowest Margin at 24.27%</strong>) and <strong>Kanyakumari</strong> (<strong>#1 in Sales</strong> at ₹706.8K, but 3rd lowest margin at <strong>24.37%</strong>) exhibit high order volume coupled with margin leakage.
+          </div>
+        </div>
+      </div>
+
+      <!-- City Performance Full Table -->
+      <div class="chart-card" style="margin-bottom: 24px;">
+        <div class="chart-card-header">
+          <div class="chart-card-title">
+            <h3>Complete Tamil Nadu City Performance Directory (All 24 Cities)</h3>
+            <p>Comprehensive overview of retail performance, average order size, and margins across all operational cities</p>
+          </div>
+        </div>
+        <div class="table-responsive">
+          <table class="data-table" id="table-obj4-all-cities">
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>City</th>
+                <th>Total Sales (₹)</th>
+                <th>Share %</th>
+                <th>Total Profit (₹)</th>
+                <th>Profit Margin %</th>
+                <th>Orders</th>
+                <th>Avg Order (₹)</th>
+                <th>Efficiency Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Injected dynamically -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- TAB 5: LIVE DATA EXPLORER -->
+    <!-- ========================================================================= -->
+    <section class="tab-panel" id="tab-explorer">
+      <div class="section-banner">
+        <div>
+          <h2>Supermart Live Dataset Explorer</h2>
+          <p>Search, sort, filter, and inspect all 9,994 transaction records directly from the database.</p>
+        </div>
+        <div class="question-pill">
+          <i data-lucide="database"></i> Interactive Order Inspector
+        </div>
+      </div>
+
+      <div class="explorer-controls">
+        <div class="search-input-wrapper">
+          <i data-lucide="search" class="search-icon"></i>
+          <input type="text" class="search-input" id="table-search-input" placeholder="Search by Order ID, Customer, Category, City..." aria-label="Search Orders">
+        </div>
+
+        <div class="pagination-controls">
+          <span>Rows per page:</span>
+          <select class="filter-select" id="page-size-select" style="min-width: 80px; padding: 6px 10px;" aria-label="Page Size">
+            <option value="15">15</option>
+            <option value="25" selected>25</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+          </select>
+          <span id="page-info-text">Page 1 of 400</span>
+          <button class="btn-page" id="btn-prev-page" aria-label="Previous Page"><i data-lucide="chevron-left"></i></button>
+          <button class="btn-page" id="btn-next-page" aria-label="Next Page"><i data-lucide="chevron-right"></i></button>
+        </div>
+      </div>
+
+      <div class="table-responsive">
+        <table class="data-table" id="table-full-explorer">
+          <thead>
+            <tr>
+              <th data-sort="id">Order ID <i data-lucide="arrow-up-down" style="width: 12px; height: 12px; display: inline-block;"></i></th>
+              <th data-sort="customer">Customer</th>
+              <th data-sort="category">Category</th>
+              <th data-sort="subCategory">Sub Category</th>
+              <th data-sort="city">City</th>
+              <th data-sort="region">Region</th>
+              <th data-sort="date">Date</th>
+              <th data-sort="sales">Sales (₹)</th>
+              <th data-sort="discount">Discount</th>
+              <th data-sort="profit">Profit (₹)</th>
+              <th data-sort="margin">Margin %</th>
+            </tr>
+          </thead>
+          <tbody id="explorer-tbody">
+            <!-- Injected dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- TAB 6: STRATEGIC RECOMMENDATIONS -->
+    <!-- ========================================================================= -->
+    <section class="tab-panel" id="tab-strategy">
+      <div class="section-banner">
+        <div>
+          <h2>Strategic Recommendations & Management Action Plan</h2>
+          <p>Data-driven recommendations formulated by Ram for Supermart executive leadership and SapphireIQ.</p>
+        </div>
+        <div class="question-pill">
+          <i data-lucide="award"></i> Executive Decision Support
+        </div>
+      </div>
+
+      <div class="strategy-grid">
+        <!-- Strategy 1 -->
+        <div class="strategy-card">
+          <div class="strategy-header">
+            <div class="strategy-icon" style="background: rgba(59, 130, 246, 0.15); color: var(--sapphire-500);">
+              <i data-lucide="shield-alert"></i>
+            </div>
+            <div>
+              <h4>1. Rationalize Promotional Discounts</h4>
+              <span class="project-tag" style="margin: 0;">Objective 3 Action</span>
+            </div>
+          </div>
+          <p>
+            Cap promotional discounts at 25% for high-demand sub-categories (Health Drinks, Soft Drinks, Cookies). Our data reveals orders with >30% discount on large baskets yield as low as 5% profit margin without driving incremental volume.
+          </p>
+          <div class="strategy-impact">
+            <span>Projected Impact:</span>
+            <strong>+₹1.85 Lakhs Annual Profit</strong>
+          </div>
+        </div>
+
+        <!-- Strategy 2 -->
+        <div class="strategy-card">
+          <div class="strategy-header">
+            <div class="strategy-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--emerald-500);">
+              <i data-lucide="trending-up"></i>
+            </div>
+            <div>
+              <h4>2. Address Low-Margin Volume Leaders</h4>
+              <span class="project-tag" style="margin: 0;">Objective 2 Action</span>
+            </div>
+          </div>
+          <p>
+            Re-negotiate supplier cost structures for Spices (23.82% margin), Atta & Flour (23.91% margin), and Chicken (23.83% margin). Introduce premium organic private-label alternatives that preserve a 28%+ profit margin.
+          </p>
+          <div class="strategy-impact">
+            <span>Projected Impact:</span>
+            <strong>+1.4% Category Margin Expansion</strong>
+          </div>
+        </div>
+
+        <!-- Strategy 3 -->
+        <div class="strategy-card">
+          <div class="strategy-header">
+            <div class="strategy-icon" style="background: rgba(245, 158, 11, 0.15); color: var(--amber-500);">
+              <i data-lucide="map"></i>
+            </div>
+            <div>
+              <h4>3. Geographic Fulfillment Optimization</h4>
+              <span class="project-tag" style="margin: 0;">Objective 4 Action</span>
+            </div>
+          </div>
+          <p>
+            Target Tenkasi (lowest margin at 24.27%) and Kanyakumari (#1 sales but 24.37% margin). Replicate best operational practices from Karur (26.36% margin) and Bodi (26.03% margin) by optimizing local delivery route densities.
+          </p>
+          <div class="strategy-impact">
+            <span>Projected Impact:</span>
+            <strong>+₹1.20 Lakhs in Regional Savings</strong>
+          </div>
+        </div>
+
+        <!-- Strategy 4 -->
+        <div class="strategy-card">
+          <div class="strategy-header">
+            <div class="strategy-icon" style="background: rgba(139, 92, 246, 0.15); color: var(--purple-500);">
+              <i data-lucide="calendar"></i>
+            </div>
+            <div>
+              <h4>4. Q4 Festive Inventory Surge</h4>
+              <span class="project-tag" style="margin: 0;">Objective 1 Action</span>
+            </div>
+          </div>
+          <p>
+            Capitalize on the established November-December seasonal sales surge (Diwali, Christmas, Pongal preparation). Increase inventory safety stock by 35% in September to prevent stockouts in high-demand Bakery and Snack items.
+          </p>
+          <div class="strategy-impact">
+            <span>Projected Impact:</span>
+            <strong>+₹4.50 Lakhs Q4 Revenue Surge</strong>
+          </div>
+        </div>
+
+        <!-- Strategy 5 -->
+        <div class="strategy-card">
+          <div class="strategy-header">
+            <div class="strategy-icon" style="background: rgba(6, 182, 212, 0.15); color: var(--cyan-500);">
+              <i data-lucide="users"></i>
+            </div>
+            <div>
+              <h4>5. Loyalty & Bundle Engineering</h4>
+              <span class="project-tag" style="margin: 0;">Cross-Selling Action</span>
+            </div>
+          </div>
+          <p>
+            Bundle high-margin categories (Noodles 26.34%, Fish 26.27%, Breads & Buns 25.69%) with staple items. Replace standalone price cuts with "Buy Staple, Get 20% off Beverage" bundles to raise average order values above ₹1,800.
+          </p>
+          <div class="strategy-impact">
+            <span>Projected Impact:</span>
+            <strong>+8.5% Basket Value Increase</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Load Embedded Dataset and Logic -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

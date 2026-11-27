@@ -1,0 +1,2216 @@
+{
+  "kpis": {
+    "total_sales": 14956982.0,
+    "total_profit": 3747121.1999999997,
+    "overall_margin": 25.05,
+    "total_orders": 9994,
+    "avg_order_value": 1496.6,
+    "avg_discount": 22.68,
+    "unique_customers": 50,
+    "unique_cities": 24,
+    "unique_categories": 7,
+    "unique_subcategories": 23
+  },
+  "categories": [
+    {
+      "Category": "Eggs, Meat & Fish",
+      "Sales": 2267401,
+      "Profit": 567357.22,
+      "Orders": 1490,
+      "Avg_Discount": 0.22779194630872485,
+      "Sales_Share_Pct": 15.159482039892808,
+      "Profit_Share_Pct": 15.14114942425668,
+      "Profit_Margin_Pct": 25.022359079845163
+    },
+    {
+      "Category": "Snacks",
+      "Sales": 2237546,
+      "Profit": 568178.85,
+      "Orders": 1514,
+      "Avg_Discount": 0.22204755614266844,
+      "Sales_Share_Pct": 14.959876263807764,
+      "Profit_Share_Pct": 15.163076390483447,
+      "Profit_Margin_Pct": 25.392946111498937
+    },
+    {
+      "Category": "Food Grains",
+      "Sales": 2115272,
+      "Profit": 529162.64,
+      "Orders": 1398,
+      "Avg_Discount": 0.22854792560801143,
+      "Sales_Share_Pct": 14.142371769919896,
+      "Profit_Share_Pct": 14.121844791142598,
+      "Profit_Margin_Pct": 25.016292940104158
+    },
+    {
+      "Category": "Bakery",
+      "Sales": 2112281,
+      "Profit": 528521.06,
+      "Orders": 1413,
+      "Avg_Discount": 0.22542816702052373,
+      "Sales_Share_Pct": 14.122374420187175,
+      "Profit_Share_Pct": 14.104722846968496,
+      "Profit_Margin_Pct": 25.02134233087359
+    },
+    {
+      "Category": "Fruits & Veggies",
+      "Sales": 2100727,
+      "Profit": 530400.38,
+      "Orders": 1418,
+      "Avg_Discount": 0.22929478138222847,
+      "Sales_Share_Pct": 14.045126215970575,
+      "Profit_Share_Pct": 14.154876548962442,
+      "Profit_Margin_Pct": 25.248420189772396
+    },
+    {
+      "Category": "Beverages",
+      "Sales": 2085313,
+      "Profit": 525605.76,
+      "Orders": 1400,
+      "Avg_Discount": 0.2303285714285714,
+      "Sales_Share_Pct": 13.942070666395132,
+      "Profit_Share_Pct": 14.02692178731769,
+      "Profit_Margin_Pct": 25.20512556148645
+    },
+    {
+      "Category": "Oil & Masala",
+      "Sales": 2038442,
+      "Profit": 497895.29,
+      "Orders": 1361,
+      "Avg_Discount": 0.22452608376193975,
+      "Sales_Share_Pct": 13.62869862382665,
+      "Profit_Share_Pct": 13.287408210868653,
+      "Profit_Margin_Pct": 24.42528607632692
+    }
+  ],
+  "subcategories": [
+    {
+      "Category": "Beverages",
+      "Sub Category": "Health Drinks",
+      "Sales": 1051439,
+      "Profit": 267469.79,
+      "Orders": 719,
+      "Avg_Sales": 1462.3630041724618,
+      "Avg_Discount": 0.23155771905424202,
+      "Profit_Margin_Pct": 25.438450542542174,
+      "Sales_Share_Pct": 7.029753729729701,
+      "Sales_Rank": 1.0,
+      "Profit_Margin_Rank": 16.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Beverages",
+      "Sub Category": "Soft Drinks",
+      "Sales": 1033874,
+      "Profit": 258135.97,
+      "Orders": 681,
+      "Avg_Sales": 1518.1703377386198,
+      "Avg_Discount": 0.2290308370044053,
+      "Profit_Margin_Pct": 24.967836506189343,
+      "Sales_Share_Pct": 6.912316936665432,
+      "Sales_Rank": 2.0,
+      "Profit_Margin_Rank": 12.0,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "Category": "Snacks",
+      "Sub Category": "Cookies",
+      "Sales": 768213,
+      "Profit": 190643.7,
+      "Orders": 520,
+      "Avg_Sales": 1477.3326923076922,
+      "Avg_Discount": 0.21869230769230769,
+      "Profit_Margin_Pct": 24.816515731964962,
+      "Sales_Share_Pct": 5.136149792785737,
+      "Sales_Rank": 3.0,
+      "Profit_Margin_Rank": 9.0,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "Category": "Bakery",
+      "Sub Category": "Breads & Buns",
+      "Sales": 742586,
+      "Profit": 190764.98,
+      "Orders": 502,
+      "Avg_Sales": 1479.2549800796812,
+      "Avg_Discount": 0.22649402390438247,
+      "Profit_Margin_Pct": 25.689277740221332,
+      "Sales_Share_Pct": 4.9648117514616255,
+      "Sales_Rank": 4.0,
+      "Profit_Margin_Rank": 19.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Snacks",
+      "Sub Category": "Noodles",
+      "Sales": 735435,
+      "Profit": 193685.81,
+      "Orders": 495,
+      "Avg_Sales": 1485.7272727272727,
+      "Avg_Discount": 0.22193939393939394,
+      "Profit_Margin_Pct": 26.336224139454878,
+      "Sales_Share_Pct": 4.9170013041401,
+      "Sales_Rank": 5.0,
+      "Profit_Margin_Rank": 23.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Snacks",
+      "Sub Category": "Chocolates",
+      "Sales": 733898,
+      "Profit": 183849.34,
+      "Orders": 499,
+      "Avg_Sales": 1470.7374749498997,
+      "Avg_Discount": 0.22565130260521044,
+      "Profit_Margin_Pct": 25.05107521753704,
+      "Sales_Share_Pct": 4.9067251668819285,
+      "Sales_Rank": 6.0,
+      "Profit_Margin_Rank": 13.0,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "Category": "Oil & Masala",
+      "Sub Category": "Masalas",
+      "Sales": 697480,
+      "Profit": 168999.11,
+      "Orders": 463,
+      "Avg_Sales": 1506.4362850971922,
+      "Avg_Discount": 0.223866090712743,
+      "Profit_Margin_Pct": 24.22995784825371,
+      "Sales_Share_Pct": 4.663240217846087,
+      "Sales_Rank": 7.0,
+      "Profit_Margin_Rank": 4.0,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "Category": "Bakery",
+      "Sub Category": "Cakes",
+      "Sales": 685612,
+      "Profit": 168398.46,
+      "Orders": 452,
+      "Avg_Sales": 1516.8407079646017,
+      "Avg_Discount": 0.22464601769911505,
+      "Profit_Margin_Pct": 24.56177254773837,
+      "Sales_Share_Pct": 4.583892659628794,
+      "Sales_Rank": 8.0,
+      "Profit_Margin_Rank": 6.0,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "Category": "Bakery",
+      "Sub Category": "Biscuits",
+      "Sales": 684083,
+      "Profit": 169357.62,
+      "Orders": 459,
+      "Avg_Sales": 1490.3769063180828,
+      "Avg_Discount": 0.2250326797385621,
+      "Profit_Margin_Pct": 24.756881840361476,
+      "Sales_Share_Pct": 4.573670009096755,
+      "Sales_Rank": 9.0,
+      "Profit_Margin_Rank": 7.0,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "Category": "Oil & Masala",
+      "Sub Category": "Spices",
+      "Sales": 672876,
+      "Profit": 160302.6,
+      "Orders": 447,
+      "Avg_Sales": 1505.3154362416108,
+      "Avg_Discount": 0.22017897091722596,
+      "Profit_Margin_Pct": 23.823497940185117,
+      "Sales_Share_Pct": 4.498741791626145,
+      "Sales_Rank": 10.0,
+      "Profit_Margin_Rank": 1.0,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "Category": "Oil & Masala",
+      "Sub Category": "Edible Oil & Ghee",
+      "Sales": 668086,
+      "Profit": 168593.58,
+      "Orders": 451,
+      "Avg_Sales": 1481.3436807095343,
+      "Avg_Discount": 0.22951219512195123,
+      "Profit_Margin_Pct": 25.23531102283239,
+      "Sales_Share_Pct": 4.46671661435442,
+      "Sales_Rank": 11.0,
+      "Profit_Margin_Rank": 15.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Eggs, Meat & Fish",
+      "Sub Category": "Mutton",
+      "Sales": 611200,
+      "Profit": 151389.4,
+      "Orders": 394,
+      "Avg_Sales": 1551.2690355329948,
+      "Avg_Discount": 0.22624365482233502,
+      "Profit_Margin_Pct": 24.769208115183243,
+      "Sales_Share_Pct": 4.086385876509045,
+      "Sales_Rank": 12.0,
+      "Profit_Margin_Rank": 8.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Eggs, Meat & Fish",
+      "Sub Category": "Eggs",
+      "Sales": 575156,
+      "Profit": 144669.92,
+      "Orders": 379,
+      "Avg_Sales": 1517.5620052770448,
+      "Avg_Discount": 0.22609498680738785,
+      "Profit_Margin_Pct": 25.15316192476476,
+      "Sales_Share_Pct": 3.8454014319198886,
+      "Sales_Rank": 13.0,
+      "Profit_Margin_Rank": 14.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Eggs, Meat & Fish",
+      "Sub Category": "Fish",
+      "Sales": 560548,
+      "Profit": 147248.01,
+      "Orders": 369,
+      "Avg_Sales": 1519.10027100271,
+      "Avg_Discount": 0.23013550135501357,
+      "Profit_Margin_Pct": 26.268581816365415,
+      "Sales_Share_Pct": 3.747734670002277,
+      "Sales_Rank": 14.0,
+      "Profit_Margin_Rank": 22.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Food Grains",
+      "Sub Category": "Organic Staples",
+      "Sales": 558929,
+      "Profit": 144136.89,
+      "Orders": 372,
+      "Avg_Sales": 1502.497311827957,
+      "Avg_Discount": 0.23123655913978494,
+      "Profit_Margin_Pct": 25.78805000277316,
+      "Sales_Share_Pct": 3.7369102938012495,
+      "Sales_Rank": 15.0,
+      "Profit_Margin_Rank": 20.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Fruits & Veggies",
+      "Sub Category": "Fresh Fruits",
+      "Sales": 551212,
+      "Profit": 134668.35,
+      "Orders": 369,
+      "Avg_Sales": 1493.79945799458,
+      "Avg_Discount": 0.22672086720867207,
+      "Profit_Margin_Pct": 24.431316807326404,
+      "Sales_Share_Pct": 3.685315660605863,
+      "Sales_Rank": 16.0,
+      "Profit_Margin_Rank": 5.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Food Grains",
+      "Sub Category": "Atta & Flour",
+      "Sales": 534649,
+      "Profit": 127861.1,
+      "Orders": 353,
+      "Avg_Sales": 1514.586402266289,
+      "Avg_Discount": 0.22787535410764873,
+      "Profit_Margin_Pct": 23.914961030507868,
+      "Sales_Share_Pct": 3.5745780799896663,
+      "Sales_Rank": 17.0,
+      "Profit_Margin_Rank": 3.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Fruits & Veggies",
+      "Sub Category": "Fresh Vegetables",
+      "Sales": 525842,
+      "Profit": 131273.33,
+      "Orders": 354,
+      "Avg_Sales": 1485.4293785310736,
+      "Avg_Discount": 0.22966101694915253,
+      "Profit_Margin_Pct": 24.964405657973305,
+      "Sales_Share_Pct": 3.5156958803587517,
+      "Sales_Rank": 18.0,
+      "Profit_Margin_Rank": 11.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Food Grains",
+      "Sub Category": "Dals & Pulses",
+      "Sales": 523371,
+      "Profit": 130232.29,
+      "Orders": 343,
+      "Avg_Sales": 1525.8629737609328,
+      "Avg_Discount": 0.22597667638483968,
+      "Profit_Margin_Pct": 24.88335998746587,
+      "Sales_Share_Pct": 3.499175167824632,
+      "Sales_Rank": 19.0,
+      "Profit_Margin_Rank": 10.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Eggs, Meat & Fish",
+      "Sub Category": "Chicken",
+      "Sales": 520497,
+      "Profit": 124049.89,
+      "Orders": 348,
+      "Avg_Sales": 1495.6810344827586,
+      "Avg_Discount": 0.22890804597701148,
+      "Profit_Margin_Pct": 23.832969258228193,
+      "Sales_Share_Pct": 3.479960061461597,
+      "Sales_Rank": 20.0,
+      "Profit_Margin_Rank": 2.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Fruits & Veggies",
+      "Sub Category": "Organic Vegetables",
+      "Sales": 520271,
+      "Profit": 133596.37,
+      "Orders": 347,
+      "Avg_Sales": 1499.3400576368877,
+      "Avg_Discount": 0.2344956772334294,
+      "Profit_Margin_Pct": 25.6782273084604,
+      "Sales_Share_Pct": 3.478449061448359,
+      "Sales_Rank": 21.0,
+      "Profit_Margin_Rank": 18.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Fruits & Veggies",
+      "Sub Category": "Organic Fruits",
+      "Sales": 503402,
+      "Profit": 130862.33,
+      "Orders": 348,
+      "Avg_Sales": 1446.557471264368,
+      "Avg_Discount": 0.2264655172413793,
+      "Profit_Margin_Pct": 25.99559199208585,
+      "Sales_Share_Pct": 3.3656656135576015,
+      "Sales_Rank": 22.0,
+      "Profit_Margin_Rank": 21.0,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "Category": "Food Grains",
+      "Sub Category": "Rice",
+      "Sales": 498323,
+      "Profit": 126932.36,
+      "Orders": 330,
+      "Avg_Sales": 1510.069696969697,
+      "Avg_Discount": 0.22890909090909092,
+      "Profit_Margin_Pct": 25.471904768593863,
+      "Sales_Share_Pct": 3.331708228304346,
+      "Sales_Rank": 23.0,
+      "Profit_Margin_Rank": 17.0,
+      "High_Sales_Low_Profit": false
+    }
+  ],
+  "regions": [
+    {
+      "Region": "West",
+      "Sales": 4798743,
+      "Profit": 1192004.61,
+      "Orders": 3203,
+      "Avg_Discount": 0.2247268186075554,
+      "Sales_Share_Pct": 32.08363157754686,
+      "Profit_Share_Pct": 31.811210430022925,
+      "Profit_Margin_Pct": 24.839934332803402
+    },
+    {
+      "Region": "East",
+      "Sales": 4248368,
+      "Profit": 1074345.58,
+      "Orders": 2848,
+      "Avg_Discount": 0.22767205056179773,
+      "Sales_Share_Pct": 28.403911965662594,
+      "Profit_Share_Pct": 28.67122579328366,
+      "Profit_Margin_Pct": 25.288430286641837
+    },
+    {
+      "Region": "Central",
+      "Sales": 3468156,
+      "Profit": 856806.84,
+      "Orders": 2323,
+      "Avg_Discount": 0.2287257856220405,
+      "Sales_Share_Pct": 23.187538769519144,
+      "Profit_Share_Pct": 22.86573596818806,
+      "Profit_Margin_Pct": 24.704968288623693
+    },
+    {
+      "Region": "South",
+      "Sales": 2440461,
+      "Profit": 623562.89,
+      "Orders": 1619,
+      "Avg_Discount": 0.22677578752316244,
+      "Sales_Share_Pct": 16.316533642950162,
+      "Profit_Share_Pct": 16.64111878740405,
+      "Profit_Margin_Pct": 25.55102867859802
+    },
+    {
+      "Region": "North",
+      "Sales": 1254,
+      "Profit": 401.28,
+      "Orders": 1,
+      "Avg_Discount": 0.12,
+      "Sales_Share_Pct": 0.008384044321240743,
+      "Profit_Share_Pct": 0.010709021101319062,
+      "Profit_Margin_Pct": 31.999999999999996
+    }
+  ],
+  "yearly": [
+    {
+      "Year": 2015,
+      "Sales": 2975599,
+      "Profit": 752529.11,
+      "Orders": 1993,
+      "Profit_Margin_Pct": 25.29000413026083,
+      "YoY_Sales_Growth": NaN
+    },
+    {
+      "Year": 2016,
+      "Sales": 3131959,
+      "Profit": 797192.99,
+      "Orders": 2102,
+      "Profit_Margin_Pct": 25.453493803718374,
+      "YoY_Sales_Growth": 5.254740306069472
+    },
+    {
+      "Year": 2017,
+      "Sales": 3871912,
+      "Profit": 953216.22,
+      "Orders": 2587,
+      "Profit_Margin_Pct": 24.618747016977657,
+      "YoY_Sales_Growth": 23.62588399145711
+    },
+    {
+      "Year": 2018,
+      "Sales": 4977512,
+      "Profit": 1244182.88,
+      "Orders": 3312,
+      "Profit_Margin_Pct": 24.996079969269786,
+      "YoY_Sales_Growth": 28.5543679711729
+    }
+  ],
+  "monthly_trend": [
+    {
+      "YearMonthSort": "2015-01",
+      "Sales": 203014,
+      "Profit": 54689.18,
+      "Orders": 131,
+      "Profit_Margin_Pct": 26.93862492241914
+    },
+    {
+      "YearMonthSort": "2015-02",
+      "Sales": 120444,
+      "Profit": 32737.87,
+      "Orders": 86,
+      "Profit_Margin_Pct": 27.180988675234964
+    },
+    {
+      "YearMonthSort": "2015-03",
+      "Sales": 260072,
+      "Profit": 66217.5,
+      "Orders": 168,
+      "Profit_Margin_Pct": 25.46121843181888
+    },
+    {
+      "YearMonthSort": "2015-04",
+      "Sales": 176187,
+      "Profit": 46030.2,
+      "Orders": 121,
+      "Profit_Margin_Pct": 26.12576410291338
+    },
+    {
+      "YearMonthSort": "2015-05",
+      "Sales": 218740,
+      "Profit": 50899.84,
+      "Orders": 148,
+      "Profit_Margin_Pct": 23.2695620371217
+    },
+    {
+      "YearMonthSort": "2015-06",
+      "Sales": 209191,
+      "Profit": 51276.99,
+      "Orders": 137,
+      "Profit_Margin_Pct": 24.512044017190032
+    },
+    {
+      "YearMonthSort": "2015-07",
+      "Sales": 229055,
+      "Profit": 56202.42,
+      "Orders": 156,
+      "Profit_Margin_Pct": 24.536648403221932
+    },
+    {
+      "YearMonthSort": "2015-08",
+      "Sales": 211451,
+      "Profit": 48499.68,
+      "Orders": 150,
+      "Profit_Margin_Pct": 22.93660469801514
+    },
+    {
+      "YearMonthSort": "2015-09",
+      "Sales": 356192,
+      "Profit": 89985.8,
+      "Orders": 239,
+      "Profit_Margin_Pct": 25.26328496990387
+    },
+    {
+      "YearMonthSort": "2015-10",
+      "Sales": 226102,
+      "Profit": 59400.29,
+      "Orders": 145,
+      "Profit_Margin_Pct": 26.27145712996789
+    },
+    {
+      "YearMonthSort": "2015-11",
+      "Sales": 396619,
+      "Profit": 100548.5,
+      "Orders": 263,
+      "Profit_Margin_Pct": 25.35140777421152
+    },
+    {
+      "YearMonthSort": "2015-12",
+      "Sales": 368532,
+      "Profit": 96040.84,
+      "Orders": 249,
+      "Profit_Margin_Pct": 26.060380102677648
+    },
+    {
+      "YearMonthSort": "2016-01",
+      "Sales": 136079,
+      "Profit": 34499.19,
+      "Orders": 86,
+      "Profit_Margin_Pct": 25.352324752533455
+    },
+    {
+      "YearMonthSort": "2016-02",
+      "Sales": 148752,
+      "Profit": 39076.83,
+      "Orders": 102,
+      "Profit_Margin_Pct": 26.269784607938046
+    },
+    {
+      "YearMonthSort": "2016-03",
+      "Sales": 242347,
+      "Profit": 67550.67,
+      "Orders": 154,
+      "Profit_Margin_Pct": 27.873532579318084
+    },
+    {
+      "YearMonthSort": "2016-04",
+      "Sales": 231694,
+      "Profit": 58075.07,
+      "Orders": 159,
+      "Profit_Margin_Pct": 25.065418180876502
+    },
+    {
+      "YearMonthSort": "2016-05",
+      "Sales": 276958,
+      "Profit": 70837.51,
+      "Orders": 177,
+      "Profit_Margin_Pct": 25.57698640227038
+    },
+    {
+      "YearMonthSort": "2016-06",
+      "Sales": 216643,
+      "Profit": 59144.86,
+      "Orders": 152,
+      "Profit_Margin_Pct": 27.300609758912124
+    },
+    {
+      "YearMonthSort": "2016-07",
+      "Sales": 194498,
+      "Profit": 49658.57,
+      "Orders": 132,
+      "Profit_Margin_Pct": 25.531660993943383
+    },
+    {
+      "YearMonthSort": "2016-08",
+      "Sales": 266132,
+      "Profit": 67908.79,
+      "Orders": 178,
+      "Profit_Margin_Pct": 25.516957750289325
+    },
+    {
+      "YearMonthSort": "2016-09",
+      "Sales": 405161,
+      "Profit": 105353.67,
+      "Orders": 278,
+      "Profit_Margin_Pct": 26.002914890623728
+    },
+    {
+      "YearMonthSort": "2016-10",
+      "Sales": 228997,
+      "Profit": 55334.88,
+      "Orders": 155,
+      "Profit_Margin_Pct": 24.1640196159775
+    },
+    {
+      "YearMonthSort": "2016-11",
+      "Sales": 416833,
+      "Profit": 102338.78,
+      "Orders": 282,
+      "Profit_Margin_Pct": 24.551506238709507
+    },
+    {
+      "YearMonthSort": "2016-12",
+      "Sales": 367865,
+      "Profit": 87414.17,
+      "Orders": 247,
+      "Profit_Margin_Pct": 23.7625677898142
+    },
+    {
+      "YearMonthSort": "2017-01",
+      "Sales": 225850,
+      "Profit": 54632.17,
+      "Orders": 154,
+      "Profit_Margin_Pct": 24.18958158069515
+    },
+    {
+      "YearMonthSort": "2017-02",
+      "Sales": 203846,
+      "Profit": 50758.77,
+      "Orders": 126,
+      "Profit_Margin_Pct": 24.9005474721113
+    },
+    {
+      "YearMonthSort": "2017-03",
+      "Sales": 288295,
+      "Profit": 73797.38,
+      "Orders": 193,
+      "Profit_Margin_Pct": 25.59787023708354
+    },
+    {
+      "YearMonthSort": "2017-04",
+      "Sales": 280724,
+      "Profit": 65592.93000000001,
+      "Orders": 188,
+      "Profit_Margin_Pct": 23.365629586355286
+    },
+    {
+      "YearMonthSort": "2017-05",
+      "Sales": 388739,
+      "Profit": 99154.68,
+      "Orders": 260,
+      "Profit_Margin_Pct": 25.506748744015905
+    },
+    {
+      "YearMonthSort": "2017-06",
+      "Sales": 267878,
+      "Profit": 62796.59,
+      "Orders": 189,
+      "Profit_Margin_Pct": 23.442234897975943
+    },
+    {
+      "YearMonthSort": "2017-07",
+      "Sales": 317912,
+      "Profit": 78502.65,
+      "Orders": 208,
+      "Profit_Margin_Pct": 24.693201263242656
+    },
+    {
+      "YearMonthSort": "2017-08",
+      "Sales": 349149,
+      "Profit": 89800.06,
+      "Orders": 237,
+      "Profit_Margin_Pct": 25.71969560273694
+    },
+    {
+      "YearMonthSort": "2017-09",
+      "Sales": 355404,
+      "Profit": 85347.05,
+      "Orders": 236,
+      "Profit_Margin_Pct": 24.014093819990773
+    },
+    {
+      "YearMonthSort": "2017-10",
+      "Sales": 368989,
+      "Profit": 84244.3,
+      "Orders": 236,
+      "Profit_Margin_Pct": 22.831114206656565
+    },
+    {
+      "YearMonthSort": "2017-11",
+      "Sales": 427532,
+      "Profit": 105582.16,
+      "Orders": 293,
+      "Profit_Margin_Pct": 24.695732717083168
+    },
+    {
+      "YearMonthSort": "2017-12",
+      "Sales": 397594,
+      "Profit": 103007.48,
+      "Orders": 267,
+      "Profit_Margin_Pct": 25.907704844640513
+    },
+    {
+      "YearMonthSort": "2018-01",
+      "Sales": 337185,
+      "Profit": 82424.57,
+      "Orders": 226,
+      "Profit_Margin_Pct": 24.444910064208077
+    },
+    {
+      "YearMonthSort": "2018-02",
+      "Sales": 357259,
+      "Profit": 90832.7,
+      "Orders": 234,
+      "Profit_Margin_Pct": 25.424887826478827
+    },
+    {
+      "YearMonthSort": "2018-03",
+      "Sales": 456482,
+      "Profit": 111969.15,
+      "Orders": 304,
+      "Profit_Margin_Pct": 24.528710880166138
+    },
+    {
+      "YearMonthSort": "2018-04",
+      "Sales": 339747,
+      "Profit": 84652.87,
+      "Orders": 229,
+      "Profit_Margin_Pct": 24.91644370664053
+    },
+    {
+      "YearMonthSort": "2018-05",
+      "Sales": 366890,
+      "Profit": 89521.41,
+      "Orders": 241,
+      "Profit_Margin_Pct": 24.400068140314538
+    },
+    {
+      "YearMonthSort": "2018-06",
+      "Sales": 334982,
+      "Profit": 84524.15,
+      "Orders": 229,
+      "Profit_Margin_Pct": 25.232445325420468
+    },
+    {
+      "YearMonthSort": "2018-07",
+      "Sales": 366018,
+      "Profit": 92166.8,
+      "Orders": 244,
+      "Profit_Margin_Pct": 25.180947385101284
+    },
+    {
+      "YearMonthSort": "2018-08",
+      "Sales": 393698,
+      "Profit": 95920.86,
+      "Orders": 251,
+      "Profit_Margin_Pct": 24.36407093762224
+    },
+    {
+      "YearMonthSort": "2018-09",
+      "Sales": 589384,
+      "Profit": 152937.96,
+      "Orders": 385,
+      "Profit_Margin_Pct": 25.94878042159271
+    },
+    {
+      "YearMonthSort": "2018-10",
+      "Sales": 413301,
+      "Profit": 107752.58,
+      "Orders": 272,
+      "Profit_Margin_Pct": 26.07121202223077
+    },
+    {
+      "YearMonthSort": "2018-11",
+      "Sales": 553847,
+      "Profit": 137297.15,
+      "Orders": 375,
+      "Profit_Margin_Pct": 24.78972532125298
+    },
+    {
+      "YearMonthSort": "2018-12",
+      "Sales": 468719,
+      "Profit": 114182.68,
+      "Orders": 322,
+      "Profit_Margin_Pct": 24.360582779874505
+    }
+  ],
+  "seasonality": [
+    {
+      "Month": 1,
+      "Sales": 902128,
+      "Profit": 226245.11,
+      "Orders": 597,
+      "Month_Name": "Jan"
+    },
+    {
+      "Month": 2,
+      "Sales": 830301,
+      "Profit": 213406.17,
+      "Orders": 548,
+      "Month_Name": "Feb"
+    },
+    {
+      "Month": 3,
+      "Sales": 1247196,
+      "Profit": 319534.7,
+      "Orders": 819,
+      "Month_Name": "Mar"
+    },
+    {
+      "Month": 4,
+      "Sales": 1028352,
+      "Profit": 254351.07,
+      "Orders": 697,
+      "Month_Name": "Apr"
+    },
+    {
+      "Month": 5,
+      "Sales": 1251327,
+      "Profit": 310413.44,
+      "Orders": 826,
+      "Month_Name": "May"
+    },
+    {
+      "Month": 6,
+      "Sales": 1028694,
+      "Profit": 257742.59,
+      "Orders": 707,
+      "Month_Name": "Jun"
+    },
+    {
+      "Month": 7,
+      "Sales": 1107483,
+      "Profit": 276530.44,
+      "Orders": 740,
+      "Month_Name": "Jul"
+    },
+    {
+      "Month": 8,
+      "Sales": 1220430,
+      "Profit": 302129.39,
+      "Orders": 816,
+      "Month_Name": "Aug"
+    },
+    {
+      "Month": 9,
+      "Sales": 1706141,
+      "Profit": 433624.48,
+      "Orders": 1138,
+      "Month_Name": "Sep"
+    },
+    {
+      "Month": 10,
+      "Sales": 1237389,
+      "Profit": 306732.05,
+      "Orders": 808,
+      "Month_Name": "Oct"
+    },
+    {
+      "Month": 11,
+      "Sales": 1794831,
+      "Profit": 445766.59,
+      "Orders": 1213,
+      "Month_Name": "Nov"
+    },
+    {
+      "Month": 12,
+      "Sales": 1602710,
+      "Profit": 400645.17,
+      "Orders": 1085,
+      "Month_Name": "Dec"
+    }
+  ],
+  "discount_analysis": {
+    "correlation_discount_profit": 0.0,
+    "correlation_discount_margin": 0.0083,
+    "bands": [
+      {
+        "Discount_Band": "10% - 15%",
+        "Orders": 2207,
+        "Total_Sales": 3301810,
+        "Total_Profit": 826969.55,
+        "Avg_Sales": 1496.062528318985,
+        "Avg_Profit": 374.7030131400091,
+        "Avg_Discount": 0.12504304485727233,
+        "Profit_Margin_Pct": 25.045946011430097
+      },
+      {
+        "Discount_Band": "16% - 20%",
+        "Orders": 1875,
+        "Total_Sales": 2816273,
+        "Total_Profit": 699520.53,
+        "Avg_Sales": 1502.0122666666666,
+        "Avg_Profit": 373.07761600000003,
+        "Avg_Discount": 0.17999466666666666,
+        "Profit_Margin_Pct": 24.83851991621551
+      },
+      {
+        "Discount_Band": "21% - 25%",
+        "Orders": 2012,
+        "Total_Sales": 3021719,
+        "Total_Profit": 751465.26,
+        "Avg_Sales": 1501.8484095427436,
+        "Avg_Profit": 373.49167992047717,
+        "Avg_Discount": 0.23032803180914513,
+        "Profit_Margin_Pct": 24.86880017632348
+      },
+      {
+        "Discount_Band": "26% - 30%",
+        "Orders": 1944,
+        "Total_Sales": 2886012,
+        "Total_Profit": 738819.64,
+        "Avg_Sales": 1484.5740740740741,
+        "Avg_Profit": 380.05125514403295,
+        "Avg_Discount": 0.27944444444444444,
+        "Profit_Margin_Pct": 25.600019681137848
+      },
+      {
+        "Discount_Band": "31% - 35%",
+        "Orders": 1956,
+        "Total_Sales": 2931168,
+        "Total_Profit": 730346.22,
+        "Avg_Sales": 1498.5521472392638,
+        "Avg_Profit": 373.3876380368098,
+        "Avg_Discount": 0.330618609406953,
+        "Profit_Margin_Pct": 24.91655954213474
+      }
+    ]
+  },
+  "cities": [
+    {
+      "City": "Bodi",
+      "Region": "West",
+      "Sales": 247873,
+      "Profit": 65524.36,
+      "Orders": 164,
+      "Avg_Discount": 0.21115853658536587,
+      "Sales_Share_Pct": 1.657239408324487,
+      "Profit_Margin_Pct": 26.43465000221888,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Tenkasi",
+      "Region": "West",
+      "Sales": 225701,
+      "Profit": 55160.21,
+      "Orders": 153,
+      "Avg_Discount": 0.23555555555555555,
+      "Sales_Share_Pct": 1.5090009468487693,
+      "Profit_Margin_Pct": 24.43950624941848,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Vellore",
+      "Region": "West",
+      "Sales": 225617,
+      "Profit": 55517.4,
+      "Orders": 144,
+      "Avg_Discount": 0.22881944444444446,
+      "Sales_Share_Pct": 1.50843933622438,
+      "Profit_Margin_Pct": 24.60692235070939,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Dharmapuri",
+      "Region": "West",
+      "Sales": 220077,
+      "Profit": 55299.1,
+      "Orders": 139,
+      "Avg_Discount": 0.21971223021582734,
+      "Sales_Share_Pct": 1.4713997783777502,
+      "Profit_Margin_Pct": 25.12716003944074,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Tirunelveli",
+      "Region": "West",
+      "Sales": 219492,
+      "Profit": 54063.63,
+      "Orders": 150,
+      "Avg_Discount": 0.22746666666666665,
+      "Sales_Share_Pct": 1.4674885615293245,
+      "Profit_Margin_Pct": 24.631253075282924,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Salem",
+      "Region": "East",
+      "Sales": 217467,
+      "Profit": 49174.49,
+      "Orders": 136,
+      "Avg_Discount": 0.23389705882352943,
+      "Sales_Share_Pct": 1.4539497339770817,
+      "Profit_Margin_Pct": 22.61239176518736,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Perambalur",
+      "Region": "West",
+      "Sales": 215899,
+      "Profit": 56035.2,
+      "Orders": 145,
+      "Avg_Discount": 0.2346896551724138,
+      "Sales_Share_Pct": 1.4434663356551476,
+      "Profit_Margin_Pct": 25.95435828790314,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Kanyakumari",
+      "Region": "East",
+      "Sales": 209930,
+      "Profit": 52988.09,
+      "Orders": 142,
+      "Avg_Discount": 0.2279577464788732,
+      "Sales_Share_Pct": 1.4035585521196723,
+      "Profit_Margin_Pct": 25.24083742199781,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Chennai",
+      "Region": "West",
+      "Sales": 207339,
+      "Profit": 51681.22,
+      "Orders": 136,
+      "Avg_Discount": 0.22463235294117648,
+      "Sales_Share_Pct": 1.3862355386935679,
+      "Profit_Margin_Pct": 24.925952184586595,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Cumbum",
+      "Region": "East",
+      "Sales": 207283,
+      "Profit": 52178.3,
+      "Orders": 136,
+      "Avg_Discount": 0.23095588235294118,
+      "Sales_Share_Pct": 1.3858611316106417,
+      "Profit_Margin_Pct": 25.172493643955367,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Karur",
+      "Region": "West",
+      "Sales": 206125,
+      "Profit": 52420.11,
+      "Orders": 137,
+      "Avg_Discount": 0.2342335766423358,
+      "Sales_Share_Pct": 1.3781189280029889,
+      "Profit_Margin_Pct": 25.43122377198302,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Virudhunagar",
+      "Region": "West",
+      "Sales": 206119,
+      "Profit": 51188.65,
+      "Orders": 140,
+      "Avg_Discount": 0.21485714285714286,
+      "Sales_Share_Pct": 1.3780788129583896,
+      "Profit_Margin_Pct": 24.834513072545473,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Kanyakumari",
+      "Region": "West",
+      "Sales": 204365,
+      "Profit": 50399.89,
+      "Orders": 132,
+      "Avg_Discount": 0.22196969696969698,
+      "Sales_Share_Pct": 1.366351848253879,
+      "Profit_Margin_Pct": 24.661703324933328,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Pudukottai",
+      "Region": "East",
+      "Sales": 201623,
+      "Profit": 51758.51,
+      "Orders": 130,
+      "Avg_Discount": 0.2163076923076923,
+      "Sales_Share_Pct": 1.3480192728720273,
+      "Profit_Margin_Pct": 25.670935359557195,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Madurai",
+      "Region": "West",
+      "Sales": 199144,
+      "Profit": 54596.78,
+      "Orders": 135,
+      "Avg_Discount": 0.22362962962962965,
+      "Sales_Share_Pct": 1.3314450736117753,
+      "Profit_Margin_Pct": 27.415729321496002,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Salem",
+      "Region": "West",
+      "Sales": 198911,
+      "Profit": 49211.61,
+      "Orders": 141,
+      "Avg_Discount": 0.21382978723404256,
+      "Sales_Share_Pct": 1.3298872727131716,
+      "Profit_Margin_Pct": 24.74051711569496,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Theni",
+      "Region": "West",
+      "Sales": 195985,
+      "Profit": 47314.74,
+      "Orders": 128,
+      "Avg_Discount": 0.22671875,
+      "Sales_Share_Pct": 1.3103245026302768,
+      "Profit_Margin_Pct": 24.142021073041303,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Pudukottai",
+      "Region": "West",
+      "Sales": 195804,
+      "Profit": 51321.02,
+      "Orders": 132,
+      "Avg_Discount": 0.22037878787878787,
+      "Sales_Share_Pct": 1.309114365451533,
+      "Profit_Margin_Pct": 26.21040428183285,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Ramanadhapuram",
+      "Region": "West",
+      "Sales": 194730,
+      "Profit": 44635.19,
+      "Orders": 133,
+      "Avg_Discount": 0.224812030075188,
+      "Sales_Share_Pct": 1.3019337724682694,
+      "Profit_Margin_Pct": 22.92157859600473,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Trichy",
+      "Region": "West",
+      "Sales": 191839,
+      "Profit": 46948.02,
+      "Orders": 122,
+      "Avg_Discount": 0.23672131147540984,
+      "Sales_Share_Pct": 1.282605006812203,
+      "Profit_Margin_Pct": 24.472615057417936,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Karur",
+      "Region": "East",
+      "Sales": 190776,
+      "Profit": 49262.19,
+      "Orders": 126,
+      "Avg_Discount": 0.225,
+      "Sales_Share_Pct": 1.2754979580773715,
+      "Profit_Margin_Pct": 25.822005912693424,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Ramanadhapuram",
+      "Region": "East",
+      "Sales": 190077,
+      "Profit": 50820.9,
+      "Orders": 127,
+      "Avg_Discount": 0.2193700787401575,
+      "Sales_Share_Pct": 1.2708245553815603,
+      "Profit_Margin_Pct": 26.73700658154327,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Ooty",
+      "Region": "East",
+      "Sales": 189740,
+      "Profit": 49375.52,
+      "Orders": 123,
+      "Avg_Discount": 0.22934959349593498,
+      "Sales_Share_Pct": 1.2685714270432364,
+      "Profit_Margin_Pct": 26.02272583535364,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Dindigul",
+      "Region": "West",
+      "Sales": 189604,
+      "Profit": 47591.09,
+      "Orders": 131,
+      "Avg_Discount": 0.2066412213740458,
+      "Sales_Share_Pct": 1.2676621526989869,
+      "Profit_Margin_Pct": 25.100256323706247,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Perambalur",
+      "Region": "East",
+      "Sales": 188977,
+      "Profit": 48748.05,
+      "Orders": 122,
+      "Avg_Discount": 0.23836065573770493,
+      "Sales_Share_Pct": 1.2634701305383667,
+      "Profit_Margin_Pct": 25.79575821396255,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Coimbatore",
+      "Region": "West",
+      "Sales": 187194,
+      "Profit": 43433.75,
+      "Orders": 123,
+      "Avg_Discount": 0.22414634146341464,
+      "Sales_Share_Pct": 1.2515492764516265,
+      "Profit_Margin_Pct": 23.202533200850457,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Namakkal",
+      "Region": "East",
+      "Sales": 185645,
+      "Profit": 48136.71,
+      "Orders": 127,
+      "Avg_Discount": 0.23125984251968504,
+      "Sales_Share_Pct": 1.2411929091042564,
+      "Profit_Margin_Pct": 25.9294405989927,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Cumbum",
+      "Region": "West",
+      "Sales": 185541,
+      "Profit": 43054.76,
+      "Orders": 121,
+      "Avg_Discount": 0.22454545454545455,
+      "Sales_Share_Pct": 1.2404975816645363,
+      "Profit_Margin_Pct": 23.2049843430832,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Tirunelveli",
+      "Region": "East",
+      "Sales": 184674,
+      "Profit": 47672.87,
+      "Orders": 128,
+      "Avg_Discount": 0.226953125,
+      "Sales_Share_Pct": 1.2347009577199464,
+      "Profit_Margin_Pct": 25.814608445151997,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Tenkasi",
+      "Region": "East",
+      "Sales": 184627,
+      "Profit": 43329.72,
+      "Orders": 121,
+      "Avg_Discount": 0.23008264462809916,
+      "Sales_Share_Pct": 1.2343867232039192,
+      "Profit_Margin_Pct": 23.468788422061778,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Namakkal",
+      "Region": "West",
+      "Sales": 181625,
+      "Profit": 43237.66,
+      "Orders": 125,
+      "Avg_Discount": 0.23624,
+      "Sales_Share_Pct": 1.214315829222767,
+      "Profit_Margin_Pct": 23.80600688231246,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Viluppuram",
+      "Region": "West",
+      "Sales": 181362,
+      "Profit": 46232.47,
+      "Orders": 122,
+      "Avg_Discount": 0.2321311475409836,
+      "Sales_Share_Pct": 1.2125574531011671,
+      "Profit_Margin_Pct": 25.491817470032313,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Virudhunagar",
+      "Region": "East",
+      "Sales": 177793,
+      "Profit": 42266.24,
+      "Orders": 124,
+      "Avg_Discount": 0.21540322580645163,
+      "Sales_Share_Pct": 1.188695687405387,
+      "Profit_Margin_Pct": 23.772724460468073,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Krishnagiri",
+      "Region": "West",
+      "Sales": 177631,
+      "Profit": 44207.74,
+      "Orders": 124,
+      "Avg_Discount": 0.2318548387096774,
+      "Sales_Share_Pct": 1.1876125812012075,
+      "Profit_Margin_Pct": 24.887401410789785,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Krishnagiri",
+      "Region": "East",
+      "Sales": 177605,
+      "Profit": 43710.1,
+      "Orders": 120,
+      "Avg_Discount": 0.23008333333333333,
+      "Sales_Share_Pct": 1.1874387493412777,
+      "Profit_Margin_Pct": 24.61084991976577,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Chennai",
+      "Region": "East",
+      "Sales": 176938,
+      "Profit": 47039.2,
+      "Orders": 120,
+      "Avg_Discount": 0.22858333333333333,
+      "Sales_Share_Pct": 1.1829792935499956,
+      "Profit_Margin_Pct": 26.585131514993954,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Bodi",
+      "Region": "East",
+      "Sales": 173743,
+      "Profit": 41629.96,
+      "Orders": 116,
+      "Avg_Discount": 0.23172413793103447,
+      "Sales_Share_Pct": 1.1616180323009013,
+      "Profit_Margin_Pct": 23.960654529966675,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Vellore",
+      "Region": "East",
+      "Sales": 173322,
+      "Profit": 48584.77,
+      "Orders": 112,
+      "Avg_Discount": 0.23044642857142855,
+      "Sales_Share_Pct": 1.1588032933381882,
+      "Profit_Margin_Pct": 28.03150782935807,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Nagercoil",
+      "Region": "West",
+      "Sales": 172884,
+      "Profit": 41947.68,
+      "Orders": 110,
+      "Avg_Discount": 0.2318181818181818,
+      "Sales_Share_Pct": 1.1558748950824438,
+      "Profit_Margin_Pct": 24.263483029083087,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Kanyakumari",
+      "Region": "Central",
+      "Sales": 171409,
+      "Profit": 36634.89,
+      "Orders": 111,
+      "Avg_Discount": 0.2228828828828829,
+      "Sales_Share_Pct": 1.1460132799517977,
+      "Profit_Margin_Pct": 21.372792560483987,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Krishnagiri",
+      "Region": "Central",
+      "Sales": 170683,
+      "Profit": 41370.43,
+      "Orders": 118,
+      "Avg_Discount": 0.22483050847457628,
+      "Sales_Share_Pct": 1.14115935955529,
+      "Profit_Margin_Pct": 24.238166659831386,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Viluppuram",
+      "Region": "East",
+      "Sales": 169879,
+      "Profit": 44341.57,
+      "Orders": 115,
+      "Avg_Discount": 0.22634782608695653,
+      "Sales_Share_Pct": 1.135783943578992,
+      "Profit_Margin_Pct": 26.101854849628264,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Ooty",
+      "Region": "West",
+      "Sales": 167882,
+      "Profit": 40982.33,
+      "Orders": 116,
+      "Avg_Discount": 0.2097413793103448,
+      "Sales_Share_Pct": 1.1224323195682122,
+      "Profit_Margin_Pct": 24.411390143076687,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Coimbatore",
+      "Region": "East",
+      "Sales": 166820,
+      "Profit": 42942.56,
+      "Orders": 114,
+      "Avg_Discount": 0.2199122807017544,
+      "Sales_Share_Pct": 1.115331956674147,
+      "Profit_Margin_Pct": 25.741853494784795,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Vellore",
+      "Region": "Central",
+      "Sales": 165525,
+      "Profit": 42205.21,
+      "Orders": 112,
+      "Avg_Discount": 0.23883928571428573,
+      "Sales_Share_Pct": 1.1066737928814785,
+      "Profit_Margin_Pct": 25.497785832955742,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Madurai",
+      "Region": "East",
+      "Sales": 163914,
+      "Profit": 38630.28,
+      "Orders": 109,
+      "Avg_Discount": 0.22825688073394496,
+      "Sales_Share_Pct": 1.095902903406583,
+      "Profit_Margin_Pct": 23.567407298949448,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Coimbatore",
+      "Region": "Central",
+      "Sales": 163379,
+      "Profit": 41405.78,
+      "Orders": 114,
+      "Avg_Discount": 0.21649122807017543,
+      "Sales_Share_Pct": 1.0923259785964843,
+      "Profit_Margin_Pct": 25.343391745573175,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Dindigul",
+      "Region": "Central",
+      "Sales": 157291,
+      "Profit": 37532.06,
+      "Orders": 103,
+      "Avg_Discount": 0.24417475728155338,
+      "Sales_Share_Pct": 1.0516225800097907,
+      "Profit_Margin_Pct": 23.861543254223065,
+      "High_Sales_Low_Profit": true
+    },
+    {
+      "City": "Madurai",
+      "Region": "Central",
+      "Sales": 154870,
+      "Profit": 34830.92,
+      "Orders": 99,
+      "Avg_Discount": 0.2174747474747475,
+      "Sales_Share_Pct": 1.0354361595139983,
+      "Profit_Margin_Pct": 22.490424226770838,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Dharmapuri",
+      "Region": "East",
+      "Sales": 153974,
+      "Profit": 39077.83,
+      "Orders": 102,
+      "Avg_Discount": 0.22931372549019607,
+      "Sales_Share_Pct": 1.0294456461871786,
+      "Profit_Margin_Pct": 25.379499136217802,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Chennai",
+      "Region": "Central",
+      "Sales": 152739,
+      "Profit": 38443.14,
+      "Orders": 102,
+      "Avg_Discount": 0.2307843137254902,
+      "Sales_Share_Pct": 1.0211886328405022,
+      "Profit_Margin_Pct": 25.169170938660066,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Tirunelveli",
+      "Region": "Central",
+      "Sales": 152333,
+      "Profit": 36575.97,
+      "Orders": 98,
+      "Avg_Discount": 0.23275510204081634,
+      "Sales_Share_Pct": 1.018474181489287,
+      "Profit_Margin_Pct": 24.010536128087807,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Dindigul",
+      "Region": "East",
+      "Sales": 150801,
+      "Profit": 41153.21,
+      "Orders": 103,
+      "Avg_Discount": 0.21087378640776697,
+      "Sales_Share_Pct": 1.0082314734349482,
+      "Profit_Margin_Pct": 27.289746089216916,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Bodi",
+      "Region": "Central",
+      "Sales": 149663,
+      "Profit": 40498.29,
+      "Orders": 99,
+      "Avg_Discount": 0.21858585858585858,
+      "Sales_Share_Pct": 1.0006229866426262,
+      "Profit_Margin_Pct": 27.059654022704343,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Ramanadhapuram",
+      "Region": "Central",
+      "Sales": 147554,
+      "Profit": 40042.01,
+      "Orders": 95,
+      "Avg_Discount": 0.23926315789473684,
+      "Sales_Share_Pct": 0.9865225484659941,
+      "Profit_Margin_Pct": 27.137190452308985,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Namakkal",
+      "Region": "Central",
+      "Sales": 146414,
+      "Profit": 32847.96,
+      "Orders": 93,
+      "Avg_Discount": 0.21655913978494623,
+      "Sales_Share_Pct": 0.9789006899921389,
+      "Profit_Margin_Pct": 22.434985725408772,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Nagercoil",
+      "Region": "Central",
+      "Sales": 145804,
+      "Profit": 37221.42,
+      "Orders": 99,
+      "Avg_Discount": 0.22494949494949495,
+      "Sales_Share_Pct": 0.9748223271245495,
+      "Profit_Margin_Pct": 25.52839428273573,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Karur",
+      "Region": "Central",
+      "Sales": 143994,
+      "Profit": 39330.24,
+      "Orders": 98,
+      "Avg_Discount": 0.22336734693877552,
+      "Sales_Share_Pct": 0.9627209553371128,
+      "Profit_Margin_Pct": 27.313804741864246,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Perambalur",
+      "Region": "Central",
+      "Sales": 142832,
+      "Profit": 36888.75,
+      "Orders": 96,
+      "Avg_Discount": 0.23104166666666667,
+      "Sales_Share_Pct": 0.9549520083663937,
+      "Profit_Margin_Pct": 25.826670494006944,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Pudukottai",
+      "Region": "Central",
+      "Sales": 142595,
+      "Profit": 31597.68,
+      "Orders": 92,
+      "Avg_Discount": 0.2401086956521739,
+      "Sales_Share_Pct": 0.9533674641047238,
+      "Profit_Margin_Pct": 22.159037834426172,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Theni",
+      "Region": "East",
+      "Sales": 142572,
+      "Profit": 36079.27,
+      "Orders": 98,
+      "Avg_Discount": 0.2372448979591837,
+      "Sales_Share_Pct": 0.9532136897670934,
+      "Profit_Margin_Pct": 25.305999775552003,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Nagercoil",
+      "Region": "East",
+      "Sales": 142185,
+      "Profit": 35462.73,
+      "Orders": 103,
+      "Avg_Discount": 0.22893203883495147,
+      "Sales_Share_Pct": 0.9506262693904425,
+      "Profit_Margin_Pct": 24.941259626542887,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Salem",
+      "Region": "Central",
+      "Sales": 141730,
+      "Profit": 35873.6,
+      "Orders": 93,
+      "Avg_Discount": 0.23161290322580644,
+      "Sales_Share_Pct": 0.9475842118416671,
+      "Profit_Margin_Pct": 25.31122556974529,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Viluppuram",
+      "Region": "Central",
+      "Sales": 140820,
+      "Profit": 33252.29,
+      "Orders": 99,
+      "Avg_Discount": 0.23303030303030303,
+      "Sales_Share_Pct": 0.9415000967441158,
+      "Profit_Margin_Pct": 23.613329072574917,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Tenkasi",
+      "Region": "Central",
+      "Sales": 134524,
+      "Profit": 32114.54,
+      "Orders": 87,
+      "Avg_Discount": 0.22126436781609196,
+      "Sales_Share_Pct": 0.8994060432779822,
+      "Profit_Margin_Pct": 23.872721596146413,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Trichy",
+      "Region": "Central",
+      "Sales": 134443,
+      "Profit": 36371.07,
+      "Orders": 89,
+      "Avg_Discount": 0.22741573033707863,
+      "Sales_Share_Pct": 0.8988644901758925,
+      "Profit_Margin_Pct": 27.053152637177092,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Theni",
+      "Region": "Central",
+      "Sales": 132504,
+      "Profit": 32048.3,
+      "Orders": 88,
+      "Avg_Discount": 0.2228409090909091,
+      "Sales_Share_Pct": 0.885900644929572,
+      "Profit_Margin_Pct": 24.186666062911307,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Trichy",
+      "Region": "East",
+      "Sales": 128003,
+      "Profit": 29982.51,
+      "Orders": 94,
+      "Avg_Discount": 0.24021276595744684,
+      "Sales_Share_Pct": 0.855807675639377,
+      "Profit_Margin_Pct": 23.42328695421201,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Ooty",
+      "Region": "Central",
+      "Sales": 122100,
+      "Profit": 30403.0,
+      "Orders": 88,
+      "Avg_Discount": 0.23625,
+      "Sales_Share_Pct": 0.8163411575944933,
+      "Profit_Margin_Pct": 24.9000819000819,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Kanyakumari",
+      "Region": "South",
+      "Sales": 121060,
+      "Profit": 32194.87,
+      "Orders": 74,
+      "Avg_Discount": 0.21837837837837837,
+      "Sales_Share_Pct": 0.809387883197292,
+      "Profit_Margin_Pct": 26.594143399966956,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Cumbum",
+      "Region": "Central",
+      "Sales": 120859,
+      "Profit": 30310.23,
+      "Orders": 85,
+      "Avg_Discount": 0.2255294117647059,
+      "Sales_Share_Pct": 0.8080440292032176,
+      "Profit_Margin_Pct": 25.07900115010053,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Ooty",
+      "Region": "South",
+      "Sales": 119570,
+      "Profit": 29318.07,
+      "Orders": 77,
+      "Avg_Discount": 0.22662337662337662,
+      "Sales_Share_Pct": 0.7994259804551479,
+      "Profit_Margin_Pct": 24.51958685288952,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Coimbatore",
+      "Region": "South",
+      "Sales": 117355,
+      "Profit": 29617.32,
+      "Orders": 77,
+      "Avg_Discount": 0.2305194805194805,
+      "Sales_Share_Pct": 0.7846168431572625,
+      "Profit_Margin_Pct": 25.237373780409868,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Virudhunagar",
+      "Region": "Central",
+      "Sales": 117086,
+      "Profit": 30922.7,
+      "Orders": 82,
+      "Avg_Discount": 0.22463414634146345,
+      "Sales_Share_Pct": 0.7828183519910634,
+      "Profit_Margin_Pct": 26.41024546060161,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Dharmapuri",
+      "Region": "Central",
+      "Sales": 117005,
+      "Profit": 28086.36,
+      "Orders": 83,
+      "Avg_Discount": 0.24783132530120483,
+      "Sales_Share_Pct": 0.7822767988889737,
+      "Profit_Margin_Pct": 24.004410067945813,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Pudukottai",
+      "Region": "South",
+      "Sales": 113157,
+      "Profit": 29395.42,
+      "Orders": 76,
+      "Avg_Discount": 0.21960526315789475,
+      "Sales_Share_Pct": 0.7565496836193291,
+      "Profit_Margin_Pct": 25.97755331088664,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Cumbum",
+      "Region": "South",
+      "Sales": 112364,
+      "Profit": 30811.84,
+      "Orders": 75,
+      "Avg_Discount": 0.24426666666666666,
+      "Sales_Share_Pct": 0.7512478118914632,
+      "Profit_Margin_Pct": 27.42145171051226,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Perambalur",
+      "Region": "South",
+      "Sales": 112030,
+      "Profit": 29460.19,
+      "Orders": 71,
+      "Avg_Discount": 0.23014084507042254,
+      "Sales_Share_Pct": 0.7490147410754389,
+      "Profit_Margin_Pct": 26.296697313219674,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Krishnagiri",
+      "Region": "South",
+      "Sales": 111354,
+      "Profit": 31189.21,
+      "Orders": 78,
+      "Avg_Discount": 0.22,
+      "Sales_Share_Pct": 0.7444951127172581,
+      "Profit_Margin_Pct": 28.009061192233776,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Vellore",
+      "Region": "South",
+      "Sales": 110832,
+      "Profit": 27364.35,
+      "Orders": 66,
+      "Avg_Discount": 0.21984848484848485,
+      "Sales_Share_Pct": 0.7410051038371244,
+      "Profit_Margin_Pct": 24.689936119532263,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Theni",
+      "Region": "South",
+      "Sales": 108492,
+      "Profit": 27297.47,
+      "Orders": 73,
+      "Avg_Discount": 0.2421917808219178,
+      "Sales_Share_Pct": 0.7253602364434215,
+      "Profit_Margin_Pct": 25.16081370054935,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Virudhunagar",
+      "Region": "South",
+      "Sales": 105822,
+      "Profit": 26439.1,
+      "Orders": 70,
+      "Avg_Discount": 0.22371428571428573,
+      "Sales_Share_Pct": 0.7075090415967605,
+      "Profit_Margin_Pct": 24.98450227740923,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Tirunelveli",
+      "Region": "South",
+      "Sales": 103313,
+      "Profit": 26856.54,
+      "Orders": 70,
+      "Avg_Discount": 0.23085714285714287,
+      "Sales_Share_Pct": 0.6907342671135126,
+      "Profit_Margin_Pct": 25.995315207185932,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Ramanadhapuram",
+      "Region": "South",
+      "Sales": 102025,
+      "Profit": 23452.93,
+      "Orders": 66,
+      "Avg_Discount": 0.2278787878787879,
+      "Sales_Share_Pct": 0.6821229042062095,
+      "Profit_Margin_Pct": 22.987434452340114,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Karur",
+      "Region": "South",
+      "Sales": 101378,
+      "Profit": 28293.4,
+      "Orders": 69,
+      "Avg_Discount": 0.22014492753623188,
+      "Sales_Share_Pct": 0.6777971652302583,
+      "Profit_Margin_Pct": 27.908816508512697,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Madurai",
+      "Region": "South",
+      "Sales": 99908,
+      "Profit": 24490.63,
+      "Orders": 65,
+      "Avg_Discount": 0.2246153846153846,
+      "Sales_Share_Pct": 0.667968979303445,
+      "Profit_Margin_Pct": 24.513182127557354,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Salem",
+      "Region": "South",
+      "Sales": 98985,
+      "Profit": 26639.6,
+      "Orders": 61,
+      "Avg_Discount": 0.22114754098360656,
+      "Sales_Share_Pct": 0.661797948275929,
+      "Profit_Margin_Pct": 26.912764560286913,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Tenkasi",
+      "Region": "South",
+      "Sales": 98800,
+      "Profit": 25626.25,
+      "Orders": 71,
+      "Avg_Discount": 0.23394366197183097,
+      "Sales_Share_Pct": 0.660561067734119,
+      "Profit_Margin_Pct": 25.937500000000004,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Chennai",
+      "Region": "South",
+      "Sales": 97947,
+      "Profit": 23757.77,
+      "Orders": 74,
+      "Avg_Discount": 0.21932432432432433,
+      "Sales_Share_Pct": 0.6548580455602607,
+      "Profit_Margin_Pct": 24.25574034937262,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Bodi",
+      "Region": "South",
+      "Sales": 95898,
+      "Profit": 26002.52,
+      "Orders": 63,
+      "Avg_Discount": 0.23142857142857143,
+      "Sales_Share_Pct": 0.641158757829621,
+      "Profit_Margin_Pct": 27.114767774093306,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Nagercoil",
+      "Region": "South",
+      "Sales": 90562,
+      "Profit": 23216.64,
+      "Orders": 61,
+      "Avg_Discount": 0.23295081967213116,
+      "Sales_Share_Pct": 0.6054831114993653,
+      "Profit_Margin_Pct": 25.6361829464897,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Viluppuram",
+      "Region": "South",
+      "Sales": 89213,
+      "Profit": 20374.31,
+      "Orders": 61,
+      "Avg_Discount": 0.2139344262295082,
+      "Sales_Share_Pct": 0.5964639123053033,
+      "Profit_Margin_Pct": 22.8378263257597,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Trichy",
+      "Region": "South",
+      "Sales": 87118,
+      "Profit": 22758.34,
+      "Orders": 52,
+      "Avg_Discount": 0.23346153846153847,
+      "Sales_Share_Pct": 0.5824570758994027,
+      "Profit_Margin_Pct": 26.123579512844646,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Namakkal",
+      "Region": "South",
+      "Sales": 84846,
+      "Profit": 21279.77,
+      "Orders": 58,
+      "Avg_Discount": 0.22310344827586207,
+      "Sales_Share_Pct": 0.5672668456778246,
+      "Profit_Margin_Pct": 25.08046342785753,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Dharmapuri",
+      "Region": "South",
+      "Sales": 80497,
+      "Profit": 19129.76,
+      "Orders": 52,
+      "Avg_Discount": 0.22230769230769232,
+      "Sales_Share_Pct": 0.5381901241841436,
+      "Profit_Margin_Pct": 23.76456265450886,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Dindigul",
+      "Region": "South",
+      "Sales": 77935,
+      "Profit": 18596.59,
+      "Orders": 59,
+      "Avg_Discount": 0.2310169491525424,
+      "Sales_Share_Pct": 0.521061000140269,
+      "Profit_Margin_Pct": 23.861666773593377,
+      "High_Sales_Low_Profit": false
+    },
+    {
+      "City": "Vellore",
+      "Region": "North",
+      "Sales": 1254,
+      "Profit": 401.28,
+      "Orders": 1,
+      "Avg_Discount": 0.12,
+      "Sales_Share_Pct": 0.008384044321240743,
+      "Profit_Margin_Pct": 31.999999999999996,
+      "High_Sales_Low_Profit": false
+    }
+  ],
+  "cat_region_matrix": {
+    "categories": [
+      "Bakery",
+      "Beverages",
+      "Eggs, Meat & Fish",
+      "Food Grains",
+      "Fruits & Veggies",
+      "Oil & Masala",
+      "Snacks"
+    ],
+    "regions": [
+      "Central",
+      "East",
+      "North",
+      "South",
+      "West"
+    ],
+    "profit": [
+      [
+        109543.91,
+        153741.06,
+        0.0,
+        89102.07,
+        176134.02
+      ],
+      [
+        128017.14,
+        144498.17,
+        0.0,
+        84058.78,
+        169031.67
+      ],
+      [
+        126587.35,
+        164465.08,
+        0.0,
+        93728.18,
+        182576.61
+      ],
+      [
+        111517.05,
+        154932.01,
+        0.0,
+        94823.55,
+        167890.03
+      ],
+      [
+        131699.53,
+        141292.78,
+        0.0,
+        92961.26,
+        164446.81
+      ],
+      [
+        109261.91,
+        155569.22,
+        401.28,
+        73909.18,
+        158753.7
+      ],
+      [
+        140179.95,
+        159847.26,
+        0.0,
+        94979.87,
+        173171.77
+      ]
+    ],
+    "sales": [
+      [
+        448343,
+        588241,
+        0,
+        361385,
+        714312
+      ],
+      [
+        501194,
+        577206,
+        0,
+        344666,
+        662247
+      ],
+      [
+        516642,
+        677830,
+        0,
+        360963,
+        711966
+      ],
+      [
+        463683,
+        598868,
+        0,
+        353069,
+        699652
+      ],
+      [
+        526507,
+        564237,
+        0,
+        352162,
+        657821
+      ],
+      [
+        453293,
+        622071,
+        1254,
+        298859,
+        662965
+      ],
+      [
+        558494,
+        619915,
+        0,
+        369357,
+        689780
+      ]
+    ],
+    "margin": [
+      [
+        24.43,
+        26.14,
+        NaN,
+        24.66,
+        24.66
+      ],
+      [
+        25.54,
+        25.03,
+        NaN,
+        24.39,
+        25.52
+      ],
+      [
+        24.5,
+        24.26,
+        NaN,
+        25.97,
+        25.64
+      ],
+      [
+        24.05,
+        25.87,
+        NaN,
+        26.86,
+        24.0
+      ],
+      [
+        25.01,
+        25.04,
+        NaN,
+        26.4,
+        25.0
+      ],
+      [
+        24.1,
+        25.01,
+        32.0,
+        24.73,
+        23.95
+      ],
+      [
+        25.1,
+        25.79,
+        NaN,
+        25.71,
+        25.11
+      ]
+    ]
+  }
+}
